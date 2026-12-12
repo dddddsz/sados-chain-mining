@@ -1,0 +1,13 @@
+# Auto detect text files and normalize line endings to LF in the repo
+* text=auto
+
+# Keep Unix shell scripts with LF and Windows batch files with CRLF
+*.sh text eol=lf
+gradlew text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary files
+*.jar binary
+*.png binary
+*.ogg binary

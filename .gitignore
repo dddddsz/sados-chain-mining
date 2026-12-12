@@ -1,0 +1,39 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+*.ids
+*.orig
+
+# Eclipse
+.settings/
+.classpath
+.project
+bin/
+
+# VS Code
+.vscode/
+
+# Minecraft / NeoForge runtime & datagen cache
+run/
+runs/
+run-data/
+logs/
+crash-reports/
+saves/
+repo/
+src/generated/**/.cache/
+*.log
+hs_err_pid*.log
+replay_pid*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
